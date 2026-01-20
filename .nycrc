@@ -1,0 +1,61 @@
+# Test Coverage Configuration
+*.js
+*.jsx
+*.ts
+*.tsx
+
+# Coverage Directories
+coverage/
+coverage-backend/
+coverage-frontend/
+
+# Test Reports
+test-results/
+junit.xml
+lcov.info
+
+# Node Modules
+node_modules/
+
+# Build Outputs
+dist/
+build/
+
+# Environment Variables
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Documentation (not code)
+README.md
+SECURITY.md
+DEPLOYMENT.md
+*.md
+
+# Configuration Files
+vercel.json
+vite.config.js
+tailwind.config.js
+postcss.config.js
+docker-compose.yml
+Dockerfile
+*.json
+!package*.json

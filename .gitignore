@@ -1,0 +1,31 @@
+# Node modules
+backend/node_modules/
+frontend/node_modules/
+
+# Logs
+backend/npm-debug.log*
+frontend/npm-debug.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+*.tmp
+*.temp
+
+# Optional: IDE/editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Build directories (if you add build steps later)
+dist/
+build/
